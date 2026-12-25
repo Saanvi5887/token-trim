@@ -1,0 +1,2 @@
+import { Resend } from 'resend';
+export async function sendReportEmail(to:string,url:string){if(!process.env.RESEND_API_KEY){console.info(`[email:dev] report for ${to}: ${url}`);return{mode:'console' as const}}const resend=new Resend(process.env.RESEND_API_KEY);await resend.emails.send({from:process.env.EMAIL_FROM||'TokenTrim <onboarding@resend.dev>',to,subject:'Your TokenTrim savings report',text:`Your report is ready: ${url}`});return{mode:'resend' as const}}
