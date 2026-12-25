@@ -4,7 +4,7 @@ TokenTrim turns an LLM workload into a transparent monthly cost plan across mode
 
 **Screenshot:** Pending capture (local verified; attach before final submit)  
 **Demo video:** Pending recording (attach before final submit)  
-**Deployed URL:** Pending Vercel production deploy
+**Deployed URL:** https://token-trim-weld.vercel.app
 
 ## Quick start
 
