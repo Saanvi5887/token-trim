@@ -1,0 +1,11 @@
+# Go-to-Market
+
+TokenTrim’s wedge is a free, credible LLM cost report for engineering and FinOps leaders who know spend is rising but cannot safely compare providers. The product should not lead with “AI magic.” It should lead with an auditable savings ledger: current model, eligible alternative, each sequential lever, and the quality assumption that must be tested. That creates a useful artifact even when the buyer never speaks to Meterline.
+
+Initial distribution should target high-intent moments. Publish provider price-change explainers, migration checklists, and cost-per-feature templates. Each asset links to a preconfigured workload builder rather than a generic contact form. Partner with fractional CTOs, cloud cost consultants, and LLM observability vendors whose users already have token data. A CSV/API import can follow once manual reports reveal the dominant telemetry formats. For founder-led outbound, use public engineering signals only—teams announcing LLM features, hiring inference engineers, or discussing latency/cost—and offer to model one workload without claiming knowledge of their bill.
+
+The conversion ladder is: visit → completed report → qualified report (credible volume plus >$1,000 monthly savings) → evaluation call → paid implementation or capacity plan. Low-savings users receive an honest “already efficient” result and may opt into price-drop alerts; this protects trust and creates a future reactivation channel. High-savings calls should focus on eval design, staged routing, rollback, and procurement—not a hard sell.
+
+Pricing can begin as success-aligned implementation: a fixed diagnostic, then an optional share of verified savings or contracted capacity margin. Avoid advertising a percentage until customer conversations validate procurement preferences. The free calculator must keep its math and assumptions visible even if Meterline’s commercial model changes.
+
+Launch evidence required before claims: Not yet collected (templates in `CUSTOMER_CONVERSATIONS.md`), Not yet benchmarked in production, and None published. No mocked social proof should escape a clearly labeled prototype context. The first GTM milestone is not traffic; it is ten reports where a buyer supplies real token volumes and agrees to run an eval on one recommendation.
